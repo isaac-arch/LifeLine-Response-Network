@@ -1,0 +1,18 @@
+lifeline-response/
+│
+├── css/
+│   └── style.css
+│
+├── index.html
+├── about.html
+├── services.html
+├── fleet.html
+├── firstaid.html
+├── blood.html
+├── disaster.html
+├── book.html
+├── news.html
+├── volunteer.html
+├── contact.html
+├── admin-dashboard.html
+└── README.md
